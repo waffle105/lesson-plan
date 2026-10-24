@@ -1,0 +1,4 @@
+interface:
+  display_name: "教案助手"
+  short_description: "把课程大纲转成可以授课的教案，写清教学步骤、练习、反馈与时间安排"
+  default_prompt: "请使用 $lesson-plan，根据我的课程大纲、学员情况和授课时长，生成可直接备课和授课的教案。"
